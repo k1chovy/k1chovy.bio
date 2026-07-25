@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
-const BG = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260713_140344_79e1296a-86d7-43fd-9b5f-63ffe560f291.png&w=1280&q=85";
+const BG = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260713_140344_79e1296a-86d7-43fd-9b5f-63ffe560f291.png&w=1920&q=95";
 const VIDEO = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260713_162101_0d7498c5-29bb-47bf-a99f-2773c0a880a9.mp4";
 const OVERLAY = "https://soft-zoom-63098134.figma.site/_assets/v11/3f10f1876e118f72a396e05a6c2d099569478272.png";
-const links = [["Giới thiệu", "about"], ["Kỹ năng", "skills"], ["Kinh nghiệm", "experience"], ["Dự án", "projects"], ["Liên hệ", "contact"]];
+const links = [["Giới thiệu", "about"], ["Kỹ năng", "skills"], ["Kinh nghiệm", "experience"], ["Dự án", "projects"]];
 const skills = ["Flutter", "Dart", "Firebase", "RESTful API", "Provider / Cubit", "SQLite / Hive", "Figma", "HTML / CSS", "Git / GitHub", "Industrial Electrical", "IT Support", "AI Tools"];
 const projects = [
   ["01", "Restaurant Manager", "Ứng dụng quản lý nhà hàng: bàn, món ăn, hóa đơn, đặt bàn và phân quyền.", "Flutter · Firebase · Provider", "https://github.com/k1chovy/foodapp"],
@@ -48,6 +48,7 @@ export default function App() {
         <nav className="top-nav liquid-glass absolute hidden rounded-full p-1.5 md:flex">
           {links.map(([label, id]) => <a className="rounded-full px-3 py-2 text-[13px] font-medium text-white/70 transition hover:bg-white/5 hover:text-white" href={`#${id}`} key={id}>{label}</a>)}
         </nav>
+        <a href="#contact" className="liquid-glass hidden items-center gap-3 rounded-full px-5 py-3 text-sm font-medium text-white md:flex"><i className="size-2 rounded-full bg-green-400 shadow-[0_0_12px_#4ade80]" />Liên hệ</a>
         <button onClick={() => setMenu(true)} aria-label="Mở menu" className="liquid-glass flex h-11 w-14 flex-col items-center justify-center gap-1.5 rounded-full md:hidden"><i className="h-px w-5 bg-white"/><i className="h-px w-3.5 bg-white"/></button>
       </header>
 
@@ -57,7 +58,7 @@ export default function App() {
         <h1 className="measured-title absolute inset-x-0 top-24 z-20 whitespace-nowrap text-center text-[clamp(4rem,15vw,12rem)] uppercase leading-none tracking-[-.035em] text-white sm:top-28 md:top-32">Trần Khải</h1>
         <img className="pointer-events-none absolute inset-0 z-[25] h-full w-full object-cover" src={OVERLAY} alt="" />
         <div ref={reveal} className="video-reveal pointer-events-none absolute inset-0 z-30">
-          <video className="h-full w-full object-cover" src={VIDEO} autoPlay loop muted playsInline />
+          <video className="hero-video h-full w-full object-cover" src={VIDEO} autoPlay loop muted playsInline preload="auto" />
         </div>
         <div className="absolute inset-x-0 bottom-7 z-40 flex items-end justify-between px-6 text-[10px] uppercase tracking-[.2em] text-white/60 sm:px-8">
           <span>IT · Flutter · Industrial Electrical</span><a href="#about" className="hidden hover:text-white sm:block">Cuộn để khám phá ↓</a>
