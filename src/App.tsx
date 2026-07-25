@@ -48,7 +48,6 @@ export default function App() {
         <nav className="top-nav liquid-glass absolute hidden rounded-full p-1.5 md:flex">
           {links.map(([label, id]) => <a className="rounded-full px-3 py-2 text-[13px] font-medium text-white/70 transition hover:bg-white/5 hover:text-white" href={`#${id}`} key={id}>{label}</a>)}
         </nav>
-        <a href="#contact" className="liquid-glass hidden items-center gap-3 rounded-full px-5 py-3 text-sm font-medium text-white md:flex"><i className="size-2 rounded-full bg-green-400 shadow-[0_0_12px_#4ade80]" />Liên hệ</a>
         <button onClick={() => setMenu(true)} aria-label="Mở menu" className="liquid-glass flex h-11 w-14 flex-col items-center justify-center gap-1.5 rounded-full md:hidden"><i className="h-px w-5 bg-white"/><i className="h-px w-3.5 bg-white"/></button>
       </header>
 
