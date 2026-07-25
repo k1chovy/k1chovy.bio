@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+.DS_Store
+public/Tran-Quang-Khai-CV.pdf
+public/tran-quang-khai.jpg
