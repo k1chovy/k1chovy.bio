@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-const BG = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260713_140344_79e1296a-86d7-43fd-9b5f-63ffe560f291.png&w=1920&q=95";
+const BG = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260713_140344_79e1296a-86d7-43fd-9b5f-63ffe560f291.png&w=2560&q=100";
 const VIDEO = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260713_162101_0d7498c5-29bb-47bf-a99f-2773c0a880a9.mp4";
 const OVERLAY = "https://soft-zoom-63098134.figma.site/_assets/v11/3f10f1876e118f72a396e05a6c2d099569478272.png";
 const links = [["Giới thiệu", "about"], ["Kỹ năng", "skills"], ["Kinh nghiệm", "experience"], ["Dự án", "projects"]];
@@ -33,7 +33,7 @@ export default function App() {
       x += (targetX - x) * .1; y += (targetY - y) * .1;
       gridX += (((targetX / innerWidth) - .5) * 16 - gridX) * .06;
       gridY += (((targetY / innerHeight) - .5) * 16 - gridY) * .06;
-      reveal.current?.style.setProperty("--mask", `radial-gradient(circle 260px at ${x}px ${y}px, #fff 0 40%, rgba(255,255,255,.75) 60%, rgba(255,255,255,.4) 75%, rgba(255,255,255,.12) 88%, transparent 100%)`);
+      reveal.current?.style.setProperty("--mask", `radial-gradient(circle 280px at ${x}px ${y}px, #fff 0 68%, rgba(255,255,255,.9) 78%, rgba(255,255,255,.45) 88%, transparent 100%)`);
       if (grid.current) grid.current.style.transform = `translate3d(${gridX}px,${gridY}px,0) scale(1.04)`;
       frame = requestAnimationFrame(animate);
     };
